@@ -1,2 +1,3 @@
 # Dotun-A
 M365 Support Engineer exploring AI tools, automation, and cybersecurity. I use GitHub to showcase projects that reflect my learning journey and problem-solving approach.
+I’m a M365 Support Engineer (Administrator) with hands-on experience in Exchange Online, Office Apps, Security, and Microsoft Azure. I’m currently exploring the intersection of AI tools and Cybersecurity, building skills that connect productivity with innovation. My strength lies in patient problem analysis and delivering effective solutions that improve user experience. On GitHub, I’m focused on showcasing projects, automation workflows, and experiments with Generative AI and security tools as part of my learning journey and professional growth.
